@@ -1,0 +1,32 @@
+seed: 42
+
+data:
+  physics_dir: data/processed/physics
+  labels_dir: data/processed/labels
+  checkpoints_dir: checkpoints
+  results_dir: results
+  train_files:
+    - hai-train1_physics.npy
+    - hai-train2_physics.npy
+    - hai-train3_physics.npy
+    - hai-train4_physics.npy
+  test1_file: hai-test1_physics.npy
+  test2_file: hai-test2_physics.npy
+  label1_file: hai-test1-label.npy
+  label2_file: hai-test2-label.npy
+  train_val_split: 0.90
+
+model:
+  window_size: 60
+  input_size: 41
+  latent_size: 32
+  hidden_size: 64
+  batch_size: 512
+
+inference:
+  ewma_alpha: 0.1
+  stage1_alpha: 0.6
+  calib_split: 0.70
+  three_sigma_k: 3.5
+  cascade_fast_percentile: 99.9
+  latency_reps: 1000
