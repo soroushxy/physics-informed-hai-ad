@@ -1,0 +1,41 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter & IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets & Processed Artifacts (preserve locally, never track)
+data/raw/**
+!data/raw/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+!data/README.md
+
+# Model Checkpoints, Weights & Binary Outputs
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.joblib
+*.npy
+*.npz
+
+# Logs, Results & Large Reference PDFs
+logs/
+results/*.png
+results/*.csv
+*.log
+*.csv
+*.gz
+papers/*.pdf
+hai_dataset_technical_details.pdf
